@@ -1,0 +1,32 @@
+# Keep the build context small — never ship data/images/deps to the daemon
+.git
+.gitignore
+**/__pycache__
+**/*.pyc
+.venv
+venv
+.pytest_cache
+.ruff_cache
+
+# Large dataset — training only, not needed at runtime
+data/PlantVillage/
+data/*.zip
+
+# Node deps & build output (rebuilt inside Docker)
+frontend/node_modules/
+frontend/dist/
+
+# Local artifacts
+checkpoints/*.tmp
+*.db
+uploads/
+test_*.png
+test_*.jpg
+.env
+.env.*
+!.env.example
+
+# Docs/notebooks
+*.ipynb
+README.md
+DEPLOY.md

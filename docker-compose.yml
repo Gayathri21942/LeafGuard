@@ -1,0 +1,21 @@
+services:
+  backend:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - CHECKPOINT_PATH=/app/checkpoints/leafguard.pt
+      - DEVICE=auto
+      - MIN_CONFIDENCE=0.60
+    volumes:
+      # Mount checkpoints so retrained weights don't require a rebuild
+      - ./checkpoints:/app/checkpoints
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "5173:5173"
+    environment:
+      - VITE_API_URL=http://localhost:8000
+    depends_on:
+      - backend

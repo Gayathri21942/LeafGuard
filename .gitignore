@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Model weights & training artifacts
+checkpoints/
+*.pt
+*.pth
+*.classes.json
+
+# Data (large datasets should not be committed)
+data/PlantVillage/
+*.jpg
+*.jpeg
+*.png
+!frontend/src/assets/*.png
+!tests/test_images/*
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+
+# Env & secrets
+.env
+*.local
+
+# Database & uploads
+*.db
+uploads/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

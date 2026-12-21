@@ -1,0 +1,497 @@
+{
+  "Apple___Apple_scab": {
+    "display_name": "Apple Scab",
+    "crop": "Apple",
+    "is_healthy": false,
+    "description": "A fungal disease causing olive-green to black velvety spots on leaves and fruit. Severe infections cause premature leaf drop and cracked fruit.",
+    "prevention": [
+      "Remove and destroy fallen infected leaves in autumn",
+      "Prune trees for better air circulation",
+      "Apply dormant-season fungicide spray",
+      "Plant scab-resistant apple varieties"
+    ],
+    "recommended_supplement": "Sulfur-based fungicide or copper spray; ensure balanced potassium to strengthen leaf cuticle."
+  },
+  "Apple___Black_rot": {
+    "display_name": "Apple Black Rot",
+    "crop": "Apple",
+    "is_healthy": false,
+    "description": "A fungal disease causing brown leaf spots with yellow halos and black fruit rot. Can girdle branches and kill trees if untreated.",
+    "prevention": [
+      "Prune out dead or cankered wood during dormancy",
+      "Remove mummified fruit from trees and ground",
+      "Apply fungicide during bloom and fruit set",
+      "Improve orchard sanitation"
+    ],
+    "recommended_supplement": "Copper-based fungicide; calcium sprays to improve fruit skin integrity."
+  },
+  "Apple___Cedar_apple_rust": {
+    "display_name": "Cedar Apple Rust",
+    "crop": "Apple",
+    "is_healthy": false,
+    "description": "A rust fungus producing orange-yellow spots on leaves and fruit. Requires juniper/cedar as an alternate host to complete its lifecycle.",
+    "prevention": [
+      "Remove nearby juniper/cedar hosts within 1-2 km",
+      "Apply protective fungicide in early spring",
+      "Plant rust-resistant apple cultivars",
+      "Avoid overhead irrigation that prolongs leaf wetness"
+    ],
+    "recommended_supplement": "Myclobutanil or mancozeb fungicide; zinc foliar spray for tree vigor."
+  },
+  "Apple___healthy": {
+    "display_name": "Healthy Apple Leaf",
+    "crop": "Apple",
+    "is_healthy": true,
+    "description": "The leaf shows no signs of disease. Continue regular monitoring and good orchard practices.",
+    "prevention": [
+      "Maintain regular scouting schedule",
+      "Keep soil fertility balanced",
+      "Water at the base, avoid wetting foliage"
+    ],
+    "recommended_supplement": "Balanced NPK fertilizer and micronutrients (zinc, boron) per soil test."
+  },
+  "Background_without_leaves": {
+    "display_name": "No Leaf Detected",
+    "crop": "Unknown",
+    "is_healthy": false,
+    "description": "The image does not appear to contain a plant leaf — it may show soil, sky, a non-leaf object, or an unclear photo.",
+    "prevention": [
+      "Retake the photo in daylight",
+      "Fill the frame with a single leaf",
+      "Hold the camera steady and avoid motion blur",
+      "Ensure the leaf is clean and free of debris"
+    ],
+    "recommended_supplement": "No treatment needed — please upload a clear photo of a plant leaf for diagnosis."
+  },
+  "Blueberry___healthy": {
+    "display_name": "Healthy Blueberry Leaf",
+    "crop": "Blueberry",
+    "is_healthy": true,
+    "description": "The leaf appears healthy with no disease symptoms.",
+    "prevention": [
+      "Maintain acidic soil pH (4.5-5.5)",
+      "Mulch with pine bark or sawdust",
+      "Prune for air circulation"
+    ],
+    "recommended_supplement": "Acidifying fertilizer formulated for blueberries (e.g., ammonium sulfate); iron chelate if chlorosis appears."
+  },
+  "Cherry___Powdery_mildew": {
+    "display_name": "Cherry Powdery Mildew",
+    "crop": "Cherry",
+    "is_healthy": false,
+    "description": "A white, powdery fungal growth on leaf surfaces that distorts young leaves and reduces fruit quality.",
+    "prevention": [
+      "Prune for open canopy and sunlight penetration",
+      "Avoid excess nitrogen fertilization",
+      "Apply sulfur or potassium bicarbonate spray",
+      "Remove infected shoots during dormancy"
+    ],
+    "recommended_supplement": "Wettable sulfur or horticultural oil; potassium bicarbonate foliar spray."
+  },
+  "Cherry___healthy": {
+    "display_name": "Healthy Cherry Leaf",
+    "crop": "Cherry",
+    "is_healthy": true,
+    "description": "The leaf shows no disease symptoms.",
+    "prevention": [
+      "Prune annually for light and air flow",
+      "Monitor for aphids and cherry fruit fly",
+      "Keep area around trunk free of weeds"
+    ],
+    "recommended_supplement": "Balanced fertilizer in early spring; compost for organic matter."
+  },
+  "Corn___Cercospora_leaf_spot Gray_leaf_spot": {
+    "display_name": "Corn Gray Leaf Spot",
+    "crop": "Corn",
+    "is_healthy": false,
+    "description": "Rectangular gray-tan lesions between leaf veins caused by Cercospora zeae-maydis. Can cause significant yield loss in susceptible hybrids.",
+    "prevention": [
+      "Plant resistant hybrids",
+      "Rotate crops with non-host species",
+      "Tillage to bury infected residue",
+      "Apply fungicide at tasseling if disease pressure is high"
+    ],
+    "recommended_supplement": "Azoxystrobin or pyraclostrobin fungicide; balanced potassium nutrition."
+  },
+  "Corn___Common_rust": {
+    "display_name": "Corn Common Rust",
+    "crop": "Corn",
+    "is_healthy": false,
+    "description": "Small, circular to elongated reddish-brown pustules on leaf surfaces caused by Puccinia sorghi.",
+    "prevention": [
+      "Plant rust-resistant hybrids",
+      "Avoid late planting that extends susceptible period",
+      "Apply fungicide if pustules appear before tasseling",
+      "Rotate with non-cereal crops"
+    ],
+    "recommended_supplement": "Propiconazole or tebuconazole fungicide; ensure adequate nitrogen."
+  },
+  "Corn___Northern_Leaf_Blight": {
+    "display_name": "Corn Northern Leaf Blight",
+    "crop": "Corn",
+    "is_healthy": false,
+    "description": "Long, cigar-shaped gray-green to tan lesions caused by Exserohilum turcicum. Favorable under cool, humid conditions.",
+    "prevention": [
+      "Plant resistant hybrids",
+      "Rotate crops and till under residue",
+      "Avoid overhead irrigation",
+      "Apply fungicide at VT-R1 stages if warranted"
+    ],
+    "recommended_supplement": "Strobilurin fungicide (azoxystrobin); balanced NPK with adequate potassium."
+  },
+  "Corn___healthy": {
+    "display_name": "Healthy Corn Leaf",
+    "crop": "Corn",
+    "is_healthy": true,
+    "description": "The leaf shows no disease symptoms.",
+    "prevention": [
+      "Scout fields weekly during reproductive stages",
+      "Maintain soil fertility",
+      "Control weeds that harbor pests"
+    ],
+    "recommended_supplement": "NPK 15-15-15 or locally recommended blend; zinc if deficiency appears."
+  },
+  "Grape___Black_rot": {
+    "display_name": "Grape Black Rot",
+    "crop": "Grape",
+    "is_healthy": false,
+    "description": "A fungal disease causing small brown leaf spots that expand, tan fruit with black dots, and fruit mummification.",
+    "prevention": [
+      "Remove mummified fruit and infected canes",
+      "Open canopy for airflow and light",
+      "Apply fungicide at bloom and veraison",
+      "Avoid working vines when wet"
+    ],
+    "recommended_supplement": "Myclobutanil or mancozeb fungicide; sulfur for powdery mildew prevention."
+  },
+  "Grape___Esca_(Black_Measles)": {
+    "display_name": "Grape Esca (Black Measles)",
+    "crop": "Grape",
+    "is_healthy": false,
+    "description": "A trunk disease complex causing interveinal chlorosis, black spots on fruit ('tiger stripes'), and gradual vine decline.",
+    "prevention": [
+      "Avoid mechanical trunk wounds",
+      "Prune during dry weather",
+      "Remove and destroy severely infected vines",
+      "Protect pruning wounds with fungicidal paint"
+    ],
+    "recommended_supplement": "Trunk injections of thiophanate-methyl by a professional; improve vine vigor with balanced fertilizer."
+  },
+  "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+    "display_name": "Grape Leaf Blight",
+    "crop": "Grape",
+    "is_healthy": false,
+    "description": "Irregular brown spots on leaves that may merge, causing premature defoliation. Caused by Pseudocercospora vitis.",
+    "prevention": [
+      "Open canopy for rapid leaf drying",
+      "Remove infected leaves at first sign",
+      "Apply copper or mancozeb fungicide",
+      "Avoid overhead irrigation"
+    ],
+    "recommended_supplement": "Copper hydroxide or mancozeb spray; potassium foliar feed for vine health."
+  },
+  "Grape___healthy": {
+    "display_name": "Healthy Grape Leaf",
+    "crop": "Grape",
+    "is_healthy": true,
+    "description": "The leaf shows no disease symptoms.",
+    "prevention": [
+      "Maintain balanced canopy management",
+      "Monitor irrigation to avoid stress",
+      "Scout for mildew and pests regularly"
+    ],
+    "recommended_supplement": "Balanced fertilizer in spring; compost or well-rotted manure."
+  },
+  "Orange___Haunglongbing_(Citrus_greening)": {
+    "display_name": "Citrus Greening (HLB)",
+    "crop": "Orange",
+    "is_healthy": false,
+    "description": "A devastating bacterial disease (Candidatus Liberibacter) spread by Asian citrus psyllid. Causes mottled leaves, lopsided bitter fruit, and eventual tree death.",
+    "prevention": [
+      "Control Asian citrus psyllid vectors",
+      "Remove and destroy infected trees",
+      "Use certified disease-free planting material",
+      "Report suspected cases to agricultural authorities"
+    ],
+    "recommended_supplement": "No cure exists; manage with psyllid control (imidacloprid soil drench), acid wash foliar sprays, and enhanced nutrition programs under professional guidance."
+  },
+  "Peach___Bacterial_spot": {
+    "display_name": "Peach Bacterial Spot",
+    "crop": "Peach",
+    "is_healthy": false,
+    "description": "Small water-soaked leaf spots that turn purple/black and may drop out, plus fruit blemishes. Caused by Xanthomonas arboricola.",
+    "prevention": [
+      "Plant resistant cultivars",
+      "Apply copper spray during dormancy and early spring",
+      "Avoid overhead irrigation",
+      "Prune for open canopy"
+    ],
+    "recommended_supplement": "Copper hydroxide or copper sulfate spray; fixed copper formulations during dormancy."
+  },
+  "Peach___healthy": {
+    "display_name": "Healthy Peach Leaf",
+    "crop": "Peach",
+    "is_healthy": true,
+    "description": "The leaf shows no disease symptoms.",
+    "prevention": [
+      "Annual pruning for light penetration",
+      "Monitor for peach leaf curl and borers",
+      "Thin fruit to reduce disease pressure"
+    ],
+    "recommended_supplement": "Balanced fertilizer in early spring; zinc sulfate if deficiency appears."
+  },
+  "Pepper,_bell___Bacterial_spot": {
+    "display_name": "Pepper Bacterial Spot",
+    "crop": "Bell Pepper",
+    "is_healthy": false,
+    "description": "Small, water-soaked spots on leaves that enlarge and turn brown/black, often with a yellow halo. Causes defoliation and fruit lesions.",
+    "prevention": [
+      "Use certified disease-free seed",
+      "Rotate crops (avoid solanaceous crops for 2-3 years)",
+      "Avoid overhead irrigation and working plants when wet",
+      "Apply copper-based bactericide"
+    ],
+    "recommended_supplement": "Copper hydroxide or copper sulfate spray; avoid excess nitrogen."
+  },
+  "Pepper,_bell___healthy": {
+    "display_name": "Healthy Pepper Leaf",
+    "crop": "Bell Pepper",
+    "is_healthy": true,
+    "description": "The leaf shows no disease symptoms.",
+    "prevention": [
+      "Rotate crops regularly",
+      "Stake plants for airflow",
+      "Scout for aphids and mosaic virus"
+    ],
+    "recommended_supplement": "Balanced NPK with calcium to prevent blossom end rot; compost for organic matter."
+  },
+  "Potato___Early_blight": {
+    "display_name": "Potato Early Blight",
+    "crop": "Potato",
+    "is_healthy": false,
+    "description": "Concentric 'target-spot' rings on lower leaves, caused by Alternaria solani. Leads to premature defoliation and yield loss.",
+    "prevention": [
+      "Rotate crops (avoid solanaceous family for 3 years)",
+      "Plant certified disease-free seed",
+      "Apply chlorothalonil or mancozeb fungicide",
+      "Hill soil around stems to protect lower leaves"
+    ],
+    "recommended_supplement": "Chlorothalonil or mancozeb fungicide; balanced potassium fertilizer."
+  },
+  "Potato___Late_blight": {
+    "display_name": "Potato Late Blight",
+    "crop": "Potato",
+    "is_healthy": false,
+    "description": "Water-soaked gray-green lesions that rapidly turn brown/black, caused by Phytophthora infestans. Can destroy a field within days in humid weather.",
+    "prevention": [
+      "Use certified disease-free seed potatoes",
+      "Apply preventive fungicide (mancozeb, chlorothalonil)",
+      "Avoid overhead irrigation",
+      "Destroy volunteer potatoes and cull piles"
+    ],
+    "recommended_supplement": "Mancozeb or cymoxanil+famoxadone fungicide; copper sprays as protectant."
+  },
+  "Potato___healthy": {
+    "display_name": "Healthy Potato Leaf",
+    "crop": "Potato",
+    "is_healthy": true,
+    "description": "The leaf shows no disease symptoms.",
+    "prevention": [
+      "Hill plants properly for coverage",
+      "Scout weekly for late blight symptoms",
+      "Maintain even soil moisture"
+    ],
+    "recommended_supplement": "Balanced fertilizer; calcium to prevent hollow heart; avoid excess nitrogen."
+  },
+  "Raspberry___healthy": {
+    "display_name": "Healthy Raspberry Leaf",
+    "crop": "Raspberry",
+    "is_healthy": true,
+    "description": "The leaf shows no disease symptoms.",
+    "prevention": [
+      "Prune out old fruiting canes after harvest",
+      "Maintain row width for airflow",
+      "Monitor for anthracnose and rust"
+    ],
+    "recommended_supplement": "Composted manure in spring; balanced fertilizer if growth is weak."
+  },
+  "Soybean___healthy": {
+    "display_name": "Healthy Soybean Leaf",
+    "crop": "Soybean",
+    "is_healthy": true,
+    "description": "The leaf shows no disease symptoms.",
+    "prevention": [
+      "Rotate with non-legume crops",
+      "Use certified seed",
+      "Scout for soybean rust and frogeye leaf spot"
+    ],
+    "recommended_supplement": "Inoculate seed with Bradyrhizobium for nitrogen fixation; balanced phosphorus/potassium."
+  },
+  "Squash___Powdery_mildew": {
+    "display_name": "Squash Powdery Mildew",
+    "crop": "Squash",
+    "is_healthy": false,
+    "description": "White powdery patches on leaf surfaces caused by Podosphaera xanthii. Reduces photosynthesis and fruit quality.",
+    "prevention": [
+      "Plant resistant varieties",
+      "Space plants for good airflow",
+      "Apply sulfur or potassium bicarbonate spray at first signs",
+      "Avoid overhead watering"
+    ],
+    "recommended_supplement": "Wettable sulfur, potassium bicarbonate, or neem oil; remove severely infected leaves."
+  },
+  "Strawberry___Leaf_scorch": {
+    "display_name": "Strawberry Leaf Scorch",
+    "crop": "Strawberry",
+    "is_healthy": false,
+    "description": "Purple-brown spots on leaf edges that expand inward, causing leaf scorch. Caused by the fungus Diplocarpon earlianum.",
+    "prevention": [
+      "Remove infected leaves and old plantings",
+      "Apply fungicide during spring growth",
+      "Avoid overhead irrigation",
+      "Use clean certified plants"
+    ],
+    "recommended_supplement": "Mancozeb or captan fungicide; balanced fertilizer."
+  },
+  "Strawberry___healthy": {
+    "display_name": "Healthy Strawberry Leaf",
+    "crop": "Strawberry",
+    "is_healthy": true,
+    "description": "The leaf shows no disease symptoms.",
+    "prevention": [
+      "Replace plantings every 3-4 years",
+      "Mulch to prevent soil splash",
+      "Scout for spider mites and anthracnose"
+    ],
+    "recommended_supplement": "Balanced fertilizer after harvest; compost for soil health."
+  },
+  "Tomato___Bacterial_spot": {
+    "display_name": "Tomato Bacterial Spot",
+    "crop": "Tomato",
+    "is_healthy": false,
+    "description": "Small dark spots on leaves and fruit with yellow halos, caused by Xanthomonas species. Spreads rapidly in wet conditions.",
+    "prevention": [
+      "Use certified disease-free seed/transplants",
+      "Rotate crops for 2-3 years",
+      "Avoid overhead irrigation",
+      "Apply copper bactericide preventively"
+    ],
+    "recommended_supplement": "Copper hydroxide spray; avoid excess nitrogen which promotes lush susceptible growth."
+  },
+  "Tomato___Early_blight": {
+    "display_name": "Tomato Early Blight",
+    "crop": "Tomato",
+    "is_healthy": false,
+    "description": "Concentric-ring 'target' spots on older lower leaves caused by Alternaria solani. Can defoliate plants from the bottom up.",
+    "prevention": [
+      "Rotate crops and remove infected debris",
+      "Apply chlorothalonil or mancozeb fungicide",
+      "Mulch to prevent soil splash",
+      "Stake plants for airflow"
+    ],
+    "recommended_supplement": "Chlorothalonil or copper fungicide; balanced potassium nutrition."
+  },
+  "Tomato___Late_blight": {
+    "display_name": "Tomato Late Blight",
+    "crop": "Tomato",
+    "is_healthy": false,
+    "description": "Water-soaked gray lesions turning brown-black, caused by Phytophthora infestans. Can destroy foliage and fruit in humid weather.",
+    "prevention": [
+      "Apply preventive fungicide (mancozeb, chlorothalonil, copper)",
+      "Avoid overhead irrigation and working plants when wet",
+      "Remove and destroy infected plants",
+      "Monitor weather forecasts for blight-favorable conditions"
+    ],
+    "recommended_supplement": "Chlorothalonil, mancozeb, or copper hydroxide fungicide; apply before infection in humid periods."
+  },
+  "Tomato___Leaf_Mold": {
+    "display_name": "Tomato Leaf Mold",
+    "crop": "Tomato",
+    "is_healthy": false,
+    "description": "Pale green to yellow spots on upper leaf surfaces with olive-green to brown mold on undersides, caused by Passalora fulva.",
+    "prevention": [
+      "Improve greenhouse ventilation and reduce humidity",
+      "Space plants for airflow",
+      "Apply chlorothalonil or copper fungicide",
+      "Avoid wetting foliage"
+    ],
+    "recommended_supplement": "Chlorothalonil, copper hydroxide, or azoxystrobin; potassium bicarbonate spray."
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "display_name": "Tomato Septoria Leaf Spot",
+    "crop": "Tomato",
+    "is_healthy": false,
+    "description": "Small circular spots with dark borders and gray centers on lower leaves, caused by Septoria lycopersici. Causes yellowing and defoliation.",
+    "prevention": [
+      "Rotate crops for 2-3 years",
+      "Mulch to prevent soil splash",
+      "Apply chlorothalonil or mancozeb fungicide",
+      "Remove infected lower leaves"
+    ],
+    "recommended_supplement": "Chlorothalonil or mancozeb fungicide; avoid excess nitrogen."
+  },
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "display_name": "Tomato Spider Mites",
+    "crop": "Tomato",
+    "is_healthy": false,
+    "description": "Tiny pests causing yellow stippling, bronzing, and webbing on leaf undersides. Thrive in hot, dry conditions.",
+    "prevention": [
+      "Spray undersides of leaves with strong water jet",
+      "Apply insecticidal soap or neem oil",
+      "Release predatory mites (Phytoseiulus persimilis)",
+      "Avoid broad-spectrum insecticides that kill natural enemies"
+    ],
+    "recommended_supplement": "Insecticidal soap, neem oil, or miticide (bifenazate); ensure adequate irrigation to reduce plant stress."
+  },
+  "Tomato___Target_Spot": {
+    "display_name": "Tomato Target Spot",
+    "crop": "Tomato",
+    "is_healthy": false,
+    "description": "Concentric-ring lesions on leaves, stems, and fruit caused by Corynespora cassiicola. More common in warm, humid climates.",
+    "prevention": [
+      "Rotate crops and remove crop debris",
+      "Stake plants and prune for airflow",
+      "Apply azoxystrobin or chlorothalonil fungicide",
+      "Avoid overhead irrigation"
+    ],
+    "recommended_supplement": "Azoxystrobin or chlorothalonil fungicide; balanced potassium."
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "display_name": "Tomato Yellow Leaf Curl Virus",
+    "crop": "Tomato",
+    "is_healthy": false,
+    "description": "A viral disease causing severe upward leaf curling, yellowing, and stunted growth. Spread by whiteflies.",
+    "prevention": [
+      "Control whitefly populations aggressively",
+      "Use reflective mulches and insect exclusion nets",
+      "Plant resistant varieties",
+      "Remove infected plants immediately"
+    ],
+    "recommended_supplement": "No cure; manage with whitefly control (imidacloprid, reflective mulch, yellow sticky traps) and TYLCV-resistant cultivars."
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "display_name": "Tomato Mosaic Virus",
+    "crop": "Tomato",
+    "is_healthy": false,
+    "description": "A viral disease causing mottled light/dark green leaf patterns and distorted, fern-like leaves. Spreads by contact and contaminated tools.",
+    "prevention": [
+      "Use certified virus-free seed/transplants",
+      "Disinfect tools with bleach between plants",
+      "Control aphid and whitefly vectors",
+      "Remove and destroy infected plants"
+    ],
+    "recommended_supplement": "No chemical cure; remove infected plants, control insect vectors, and plant resistant varieties (e.g., with TMV resistance genes)."
+  },
+  "Tomato___healthy": {
+    "display_name": "Healthy Tomato Leaf",
+    "crop": "Tomato",
+    "is_healthy": true,
+    "description": "The leaf shows no disease symptoms.",
+    "prevention": [
+      "Maintain regular scouting",
+      "Stake/cage plants for airflow",
+      "Water at the base to keep foliage dry"
+    ],
+    "recommended_supplement": "Balanced fertilizer; calcium to prevent blossom end rot; compost for soil health."
+  }
+}
