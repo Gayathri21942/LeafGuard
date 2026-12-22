@@ -14,7 +14,9 @@ FROM python:3.11-slim
 
 ENV PYTHONUNBUFFERED=1 \
     PYTHONDONTWRITEBYTECODE=1 \
-    PIP_NO_CACHE_DIR=1
+    PIP_NO_CACHE_DIR=1 \
+    PIP_DEFAULT_TIMEOUT=300 \
+    PIP_RETRIES=10
 
 WORKDIR /app
 
@@ -37,8 +39,10 @@ COPY checkpoints/ ./checkpoints/
 # Built frontend (served by FastAPI at /)
 COPY --from=frontend /fe/dist ./frontend/dist
 
-EXPOSE 8000
+EXPOSE 7860
+
+ENV PORT=7860
 
 # Apply DB migrations, then serve. init_db() in lifespan is a no-op once
 # Alembic has created the schema.
-CMD ["sh", "-c", "alembic upgrade head && uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-8000}"]
+CMD ["sh", "-c", "alembic upgrade head && uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-7860}"]
