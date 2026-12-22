@@ -40,6 +40,7 @@ EXPOSE 7860
 ENV PORT=7860 \
     INFERENCE_BACKEND=onnx
 
-# Apply DB migrations, then serve. init_db() in lifespan is a no-op once
-# Alembic has created the schema.
-CMD ["sh", "-c", "alembic upgrade head && uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-7860}"]
+# init_db() in the app lifespan creates the schema via create_all, which
+# works on both SQLite (dev) and Postgres (prod) — no Alembic step needed
+# at container start (avoids silent crash-loops on migration issues).
+CMD ["sh", "-c", "uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-7860}"]

@@ -19,6 +19,12 @@ DATABASE_URL = os.getenv(
     "DATABASE_URL", f"sqlite:///{BASE_DIR / 'leafguard.db'}"
 )
 
+# Render/Postgres providers hand us a bare "postgresql://" URL, which SQLAlchemy
+# 2.x resolves to the psycopg (v3) driver. We ship psycopg2-binary, so pin the
+# dialect explicitly.
+if DATABASE_URL.startswith("postgresql://"):
+    DATABASE_URL = "postgresql+psycopg2://" + DATABASE_URL[len("postgresql://"):]
+
 _connect_args = {"check_same_thread": False} if DATABASE_URL.startswith("sqlite") else {}
 
 engine = create_engine(DATABASE_URL, connect_args=_connect_args, pool_pre_ping=True)
