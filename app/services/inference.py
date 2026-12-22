@@ -14,13 +14,13 @@ from PIL import Image, UnidentifiedImageError
 from model.model import build_model
 from model.preprocess import get_inference_transform
 
+from app.services.engine_errors import InvalidImageError, ModelNotLoadedError
 
-class ModelNotLoadedError(RuntimeError):
-    """Raised when inference is requested before a checkpoint is loaded."""
-
-
-class InvalidImageError(ValueError):
-    """Raised when the uploaded bytes are not a decodable image."""
+__all__ = [
+    "InferenceEngine",
+    "InvalidImageError",
+    "ModelNotLoadedError",
+]
 
 
 class InferenceEngine:

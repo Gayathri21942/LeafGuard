@@ -9,11 +9,15 @@ from app.config import settings
 from app.db.models import FarmerCrop, ScanHistory, User
 from app.db.session import get_db
 from app.services.disease_info import DiseaseInfoService
-from app.services.inference import (
-    InferenceEngine,
+from app.services.engine_errors import (
     InvalidImageError,
     ModelNotLoadedError,
 )
+
+# The engine is either app.services.inference.InferenceEngine (torch) or
+# app.services.onnx_inference.OnnxInferenceEngine; both expose the same
+# predict()/load()/model_loaded/class_names/device interface.
+InferenceEngine = object
 
 router = APIRouter()
 

@@ -11,6 +11,10 @@ class Settings:
     CHECKPOINT_PATH: str = os.getenv(
         "CHECKPOINT_PATH", str(BASE_DIR / "checkpoints" / "leafguard.pt")
     )
+    ONNX_PATH: str = os.getenv(
+        "ONNX_PATH", str(BASE_DIR / "checkpoints" / "leafguard.onnx")
+    )
+    INFERENCE_BACKEND: str = os.getenv("INFERENCE_BACKEND", "auto")  # auto|onnx|torch
     DEVICE: str = os.getenv("DEVICE", "auto")  # auto | cpu | cuda
     TOP_K: int = int(os.getenv("TOP_K", "3"))
 

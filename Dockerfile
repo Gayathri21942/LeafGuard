@@ -1,5 +1,6 @@
 # LeafGuard production image — FastAPI backend + built React frontend.
-# CPU-only PyTorch keeps the image small for cheap cloud deploys.
+# ONNX Runtime inference (no PyTorch) keeps RAM ~10x lower for free-tier
+# cloud hosts (Render free = 512MB).
 
 # ---------- Stage 1: build frontend ----------
 FROM node:20-alpine AS frontend
@@ -20,13 +21,8 @@ ENV PYTHONUNBUFFERED=1 \
 
 WORKDIR /app
 
-# CPU-only torch wheels (~200MB vs ~2GB+ with CUDA)
-RUN pip install --no-cache-dir \
-    torch torchvision \
-    --index-url https://download.pytorch.org/whl/cpu
-
-COPY requirements.txt .
-RUN pip install --no-cache-dir -r requirements.txt
+COPY requirements-prod.txt .
+RUN pip install --no-cache-dir -r requirements-prod.txt
 
 # App code, model package, metadata, migrations, weights
 COPY model/ ./model/
@@ -41,7 +37,8 @@ COPY --from=frontend /fe/dist ./frontend/dist
 
 EXPOSE 7860
 
-ENV PORT=7860
+ENV PORT=7860 \
+    INFERENCE_BACKEND=onnx
 
 # Apply DB migrations, then serve. init_db() in lifespan is a no-op once
 # Alembic has created the schema.

@@ -19,7 +19,7 @@ from app.api.routes import router
 from app.config import settings
 from app.db.session import init_db
 from app.services.disease_info import DiseaseInfoService
-from app.services.inference import InferenceEngine
+from app.services.onnx_inference import OnnxInferenceEngine
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger("leafguard")
@@ -35,13 +35,27 @@ async def lifespan(app: FastAPI):
     )
     app.state.disease_service = disease_service
 
-    engine = InferenceEngine(
-        checkpoint_path=settings.CHECKPOINT_PATH,
-        device=settings.DEVICE,
-        top_k=settings.TOP_K,
-        min_confidence=settings.MIN_CONFIDENCE,
-        healthy_margin=settings.HEALTHY_MARGIN,
-    )
+    backend = settings.INFERENCE_BACKEND
+    if backend == "auto":
+        backend = "onnx" if Path(settings.ONNX_PATH).exists() else "torch"
+
+    if backend == "onnx":
+        engine = OnnxInferenceEngine(
+            onnx_path=settings.ONNX_PATH,
+            top_k=settings.TOP_K,
+            min_confidence=settings.MIN_CONFIDENCE,
+            healthy_margin=settings.HEALTHY_MARGIN,
+        )
+    else:
+        from app.services.inference import InferenceEngine
+
+        engine = InferenceEngine(
+            checkpoint_path=settings.CHECKPOINT_PATH,
+            device=settings.DEVICE,
+            top_k=settings.TOP_K,
+            min_confidence=settings.MIN_CONFIDENCE,
+            healthy_margin=settings.HEALTHY_MARGIN,
+        )
     app.state.engine = engine
 
     try:
