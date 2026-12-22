@@ -23,9 +23,8 @@ services:
       - key: JWT_SECRET
         generateValue: true
       - key: IMAGE_STORAGE
-        value: cloudinary
-      - key: CLOUDINARY_URL
-        sync: false      # set manually in Render dashboard (secret)
+        value: local        # free tier: local uploads/ dir; set "cloudinary"
+                            # + CLOUDINARY_URL later for persistent image storage
       - key: DEVICE
         value: cpu
       - key: CORS_ORIGINS

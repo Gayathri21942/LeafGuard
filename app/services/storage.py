@@ -79,7 +79,12 @@ def get_storage():
     if _storage is None:
         backend = os.getenv("IMAGE_STORAGE", "local").lower()
         if backend == "cloudinary":
-            _storage = CloudinaryStorage()
+            try:
+                _storage = CloudinaryStorage()
+            except Exception:
+                # Missing/invalid Cloudinary credentials — fall back to local
+                # disk rather than crashing every authenticated scan.
+                _storage = LocalStorage(settings.UPLOAD_DIR)
         else:
             _storage = LocalStorage(settings.UPLOAD_DIR)
     return _storage
